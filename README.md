@@ -1,12 +1,13 @@
 ---
 icon: hand-wave
+cover: .gitbook/assets/Image Sequence_011_0040.jpg
 coverY: 0
-coverHeight: 264
+coverHeight: 327
 layout:
   width: wide
   cover:
     visible: true
-    size: hero
+    size: full
     mask: none
   title:
     visible: true
