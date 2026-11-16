@@ -35,10 +35,6 @@ tags:
 
 <p align="center"><a href="https://assetstore.unity.com/publishers/17659?aid=1011luj9X" class="button secondary">Purchase</a></p>
 
-{% hint style="warning" %}
-Important! Crest 5 is only supported with Planar reflections enabled. See [#reflections](pure-nature-2.md#reflections "mention") for more information
-{% endhint %}
-
 ## Installation
 
 No installation required.
