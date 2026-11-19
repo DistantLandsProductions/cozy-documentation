@@ -101,7 +101,7 @@
     * [MeridiemEvent](under-the-hood/data-structures/meridiem-architecture/meridiemevent.md)
 * [Integrations](under-the-hood/integrations/README.md)
   * [Buto](under-the-hood/integrations/buto.md)
-  * [Crest 5](under-the-hood/integrations/crest-5.md)
+  * [Dynamic Stylized Water](under-the-hood/integrations/crest-5.md)
   * [Pure Nature 2](under-the-hood/integrations/pure-nature-2.md)
   * [MicroSplat](under-the-hood/integrations/microsplat.md)
   * [Stylized Water 3](under-the-hood/integrations/stylized-water-3.md)

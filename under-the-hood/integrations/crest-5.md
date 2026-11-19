@@ -1,5 +1,5 @@
 ---
-cover: ../../.gitbook/assets/image (42).png
+cover: ../../.gitbook/assets/image (67).png
 coverY: 0
 layout:
   width: default
@@ -29,23 +29,17 @@ tags:
   - integration
 ---
 
-# Crest 5
+# Dynamic Stylized Water
 
-> Crest is a class-leading water system authored by professional game developers.
+> Stylized water for URP. A GPU ocean with waves that break on your beaches, lakes, rivers, waterfalls and a full underwater view. Anything you make buoyant floats on all of them.
 
-<p align="center"><a href="https://assetstore.unity.com/packages/tools/particles-effects/crest-water-5-oceans-rivers-lakes-268614?aid=1011luj9X" class="button secondary">Purchase</a></p>
-
-{% hint style="warning" %}
-Important! Crest 5 is only supported with Planar reflections enabled. See [#reflections](crest-5.md#reflections "mention") for more information
-{% endhint %}
+<p align="center"><a href="https://assetstore.unity.com/packages/tools/particles-effects/dynamic-stylized-water-all-in-one-stylized-water-system-431230?aid=1011luj9X" class="button secondary">Purchase</a></p>
 
 ## Installation
 
-Once Crest 5 and COZY 4 are installed, you will need to install the integration node into Crest 5's shader graph.&#x20;
+Once Dynamic Stylized Water and COZY 4 are installed, you will need to install the integration node into Dynamic Stylized Water's HLSL. Open the integrations window using the paintbrush icon in the UI, find Dynamic Stylized Water, and press install.
 
-<figure><img src="../../.gitbook/assets/image (43).png" alt=""><figcaption></figcaption></figure>
-
-Pressing install will inject a node directly into the shader graph right before the emission is sent out of the shader. If you update Crest 5, you will need to reinstall the integration.
+Pressing install will make all of the changes needed to apply the stylized fog from COZY onto the water. If you update Dynamic Stylized Water, you will need to reinstall the integration.
 
 ## Scene Setup
 
@@ -54,25 +48,3 @@ Integration requires no scene setup.
 ## Configuration
 
 No settings for this integration.
-
-## Limitations
-
-### Reflections
-
-Crest 5 is only supported with Planar reflections enabled. This is because Crest 5 is made with shader graph and adds reflections after the color is passed to the COZY Fog node. If these reflections are still enabled, the water in your scene will be slightly too light compared to other objects in the fog.
-
-{% columns %}
-{% column %}
-<figure><img src="../../.gitbook/assets/image (45).png" alt=""><figcaption></figcaption></figure>
-
-<p align="center">Planar Reflections Disabled</p>
-{% endcolumn %}
-
-{% column %}
-<figure><img src="../../.gitbook/assets/image (44).png" alt=""><figcaption></figcaption></figure>
-
-<p align="center">Planar Reflections Enabled</p>
-{% endcolumn %}
-{% endcolumns %}
-
-Be aware that this is a limitation of the integration and would require a major change to Crest 5 in order to work properly without planar reflections enabled. For performance, another workaround is disabling reflections completely on the water surface, however this has the downside of reducing the visual fidelity of the water.
