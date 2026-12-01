@@ -18,7 +18,7 @@ Thank you for considering the upgrade path for COZY 4. This guide outlines prici
 | ----------------- | ----------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
 | New Users         | $80                     | Full COZY 4 base package with launch features                                                                                    |
 | COZY 3 Owners     | $30                     | Upgrade from COZY 3 to COZY 4                                                                                                    |
-| Recent Buyers     | Free                    | For anyone who purchased COZY 3 within 30 days of the COZY 4 release                                                             |
+| Recent Buyers     | Free                    | For anyone who purchased COZY 3 within 30 days prior to the COZY 4 release                                                       |
 | COZY 3 Pro Owners | $30 base + Free modules | $30 upgrade for COZY 4 base, plus free upgrades for all included modules (_Note: COZY 4 Pro bundles are not currently planned_). |
 
 #### Optional Launch Modules ($15 each or $10 each)
