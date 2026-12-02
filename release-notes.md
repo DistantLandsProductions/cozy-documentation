@@ -4,6 +4,105 @@ icon: quote-left
 
 # Release Notes
 
+## v4.1.0
+
+#### Improved volumetric clouds
+
+* Added new cohesion property to blend nearby clouds together
+* Added new 3D noise placement
+* Added new cloud lighting support using the new cloud light component
+* Add your own custom clouds in the sky using the cloud volume component
+* Fixed an issue that caused cloud edges to become noisy due to a lack of temporal accumulation for the depth texture
+* Default clouds are significantly whiter than 4.0
+
+#### Improved VFX
+
+* Updated rain particle with new shaders
+* Added support for shifting world origins for VFX
+
+#### Bugfixes
+
+* Fixed an issue that caused shaking in the demo vegetation shaders
+* Shader variants are now saved locally in resources allowing for loading styles at runtime.
+* Settings, preferences, and integrations are now stored locally in the assets folder to prevent overwriting settings when updating COZY 4.
+
+#### Misc
+
+* Updated wind module to pass a wind position out to the shader along with the wind direction
+* Renderer feature more aggressively culls unused passes for better performance
+* Added in-editor preview for VFX graphsFlares are blocked by clouds in edit-mode as well
+
+## v4.0.9
+
+* Resolved an issue that kept point caches from importing along with lightning VFX<br>
+
+## v4.0.8
+
+* Added integration for <a href="https://assetstore.unity.com/packages/tools/particles-effects/dynamic-stylized-water-all-in-one-stylized-water-system-431230#description" target="_blank">Dynamic Stylized Water</a>
+* Increased default quality of volumetric clouds to reduce raymarching artifacts
+
+## v4.0.7
+
+* Fixed an issue with the additive fog shader functions (fixes water shader integrations)
+* Cloud noise speed now moves based on a local time speed
+* Fixed a bug that broke climate UI when changing month data
+* Fixed a bug when using custom water solutions with COZY 4
+* Fixed a bug that made tiling artifacts in the volumetric clouds on certain GPUs
+* Fixed an issue with the atmosphere module on biomes
+
+## v4.0.6
+
+* Fixed bug with biome blending
+* Fixed bug that prevented FX stopping when transitioning to a new weather instantly
+* Added partial support for floating origin with VFX Graph support coming soon.
+
+## v4.0.5
+
+* Added list item for Stylized Water 3 integration
+* Improved performance for volumetric fog froxel
+* Fixed missing features in Reflections module
+* Setup checks will now pass the renderer feature to all quality levels
+* Fixed minor bugs with lightning and thunder
+* Fixed a bug that made editor tests fail when the system was not using English
+* Added offset parameters for the sky pitch and rotation so that these can be edited at runtime without leaking into your data
+* Updated documentation links
+* Minor bug fixes
+
+## v4.0.4
+
+* NEW: Added support for GigaLights. When GigaLights is installed, your sun and moon lights will automatically be replaced with their proprietary lighting system.
+* Added save to profile function to the atmosphere module UI. Save your custom overrides to a new profile for easy assignment.
+* Added "None" for weather initialization behavior. When selected, the editor preview weather will be selected as the starting profile
+* Raised precision on shader graphs for better XR support
+* Added custom eye-based TAA for clouds using XR
+* Fixed minor bugs
+
+## v4.0.3
+
+Thank you for all of your wonderful comments, feedback, and bug reports for version 4 so far! It is only through your help that a lot of these small issues can be found and taken care of. Thanks for continuing to support Distant Lands and the development of COZY through this!
+
+* (New!) Material keywords will now be stored on copies of the main shaders to prevent dirtying the change history with runtime changes
+* Updated setup checks to include Unity 6.3 URP as a supported version
+* Fixed a major bug with thunder audio source playing
+* Updated renderer features to be better suited for VR/XR
+* Fixed a missing reference with the demo
+* Added setup checks for Visual Effects Graph package and FX Blocking renderer
+* Fixed an issue that prevented the Buto integration from working properly
+* Runtime Events are now serializable and can be saved
+* Fixed an issue that prevented saving and loading certain data with the Save/Load methods
+* Minor bug fixes
+
+## v4.0.2
+
+* Fixed an issue that prevented proper camera stacking with volumetric clouds
+* Fixed an issue with the Zephyr integration at launch
+* The wind module will now assign the wind zone automatically if a sibling has a wind zone component
+* Lowered rotational threshold for volumetric cloud TAA
+
+## v4.0.1
+
+* Fixed a few issues when importing COZY 4 into Unity 6.3
+
 ## v4.0.0
 
 ### Overview
