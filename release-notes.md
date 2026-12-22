@@ -4,6 +4,50 @@ icon: quote-left
 
 # Release Notes
 
+## v4.1.6
+
+* Fixed an issue that caused the MicroSplat integration to not display in the integrations window
+* Fixed a few regressions in the volumetric cloud shadow shader
+* Fixed an issue that caused the ambience and weather module to dirty the scene unnecessarily
+* Added a render to cubemap feature
+
+## v4.1.5
+
+* Fixed an issue that left the CozyFrameData uninitialized at runtime
+* Fixed an issue with the VFX Graph import helper
+* Fixed scene leak issue with the FX system
+
+## v4.1.4
+
+* Cloud dome radius is now exposed for the volumetric clouds override
+* FX block renderer will now no longer accept the URP defaults for a suitable renderer. You may need to re-complete this setup step
+* The reflections module now supports spreading face rendering out over up to 6 frames
+* Reflections rendering now occurs after a 1 frame delay
+* Fixed a bug in the demo terrain that caused a warning on certain Unity versions on import
+* Added a check to reimport VFX graphs when necessary
+* MSAA is no longer applied to render passes
+* Added a null ref check to the Audio FX
+* Fixed broken test case
+
+## v4.1.3
+
+* Improved depth reprojection for the clouds
+* Increased speed by which flares are blocked by the volumetric clouds
+
+## v4.1.2
+
+* Added a setup check to ensure that styles are copied correctly when setting up a project for the first time
+* Fixed issue with volumetric cloud shadows
+* Volumetric clouds no longer assign an empty resource when unused preventing a Render Graph error when toggled off
+* Minor bug fixes
+
+## v4.1.1
+
+* Re-implemented reprojection for the voluemtric clouds
+* Fixed a bug that caused some hardware to have flickering in the clouds based on texture mipmaps
+* Fixed a bug that created minor ghosting artifacts when slowly moving the camera
+* Improved cloud performance
+
 ## v4.1.0
 
 #### Improved volumetric clouds
